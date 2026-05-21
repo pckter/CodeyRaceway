@@ -1,0 +1,104 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\STUDENT\\OneDrive\\Desktop\\NK project\\aw CodeyRaceWay\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3DC28C8E-FAD9-538D-725A-D9E3B744F992}|Assembly-CSharp.csproj|C:\\Users\\STUDENT\\OneDrive\\Desktop\\NK project\\aw CodeyRaceWay\\assets\\scripts\\timerscountdown.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DC28C8E-FAD9-538D-725A-D9E3B744F992}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\timerscountdown.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DC28C8E-FAD9-538D-725A-D9E3B744F992}|Assembly-CSharp.csproj|C:\\Users\\STUDENT\\OneDrive\\Desktop\\NK project\\aw CodeyRaceWay\\assets\\scripts\\checkpointcounter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DC28C8E-FAD9-538D-725A-D9E3B744F992}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\checkpointcounter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DC28C8E-FAD9-538D-725A-D9E3B744F992}|Assembly-CSharp.csproj|c:\\users\\student\\onedrive\\desktop\\nk project\\aw codeyraceway\\assets\\scripts\\triggerfinishline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DC28C8E-FAD9-538D-725A-D9E3B744F992}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\triggerfinishline.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DC28C8E-FAD9-538D-725A-D9E3B744F992}|Assembly-CSharp.csproj|C:\\Users\\STUDENT\\OneDrive\\Desktop\\NK project\\aw CodeyRaceWay\\assets\\scripts\\checkpointcollision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DC28C8E-FAD9-538D-725A-D9E3B744F992}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\checkpointcollision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3DC28C8E-FAD9-538D-725A-D9E3B744F992}|Assembly-CSharp.csproj|C:\\Users\\STUDENT\\OneDrive\\Desktop\\NK project\\aw CodeyRaceWay\\assets\\scripts\\codeymove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3DC28C8E-FAD9-538D-725A-D9E3B744F992}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\codeymove.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CodeyMove.cs",
+              "DocumentMoniker": "C:\\Users\\STUDENT\\OneDrive\\Desktop\\NK project\\aw CodeyRaceWay\\Assets\\Scripts\\CodeyMove.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CodeyMove.cs",
+              "ToolTip": "C:\\Users\\STUDENT\\OneDrive\\Desktop\\NK project\\aw CodeyRaceWay\\Assets\\Scripts\\CodeyMove.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CodeyMove.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T16:26:24.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TimersCountdown.cs",
+              "DocumentMoniker": "C:\\Users\\STUDENT\\OneDrive\\Desktop\\NK project\\aw CodeyRaceWay\\Assets\\Scripts\\TimersCountdown.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\TimersCountdown.cs",
+              "ToolTip": "C:\\Users\\STUDENT\\OneDrive\\Desktop\\NK project\\aw CodeyRaceWay\\Assets\\Scripts\\TimersCountdown.cs",
+              "RelativeToolTip": "Assets\\Scripts\\TimersCountdown.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T15:56:56.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CheckpointCounter.cs",
+              "DocumentMoniker": "C:\\Users\\STUDENT\\OneDrive\\Desktop\\NK project\\aw CodeyRaceWay\\Assets\\Scripts\\CheckpointCounter.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CheckpointCounter.cs",
+              "ToolTip": "C:\\Users\\STUDENT\\OneDrive\\Desktop\\NK project\\aw CodeyRaceWay\\Assets\\Scripts\\CheckpointCounter.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CheckpointCounter.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T14:44:49.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CheckpointCollision.cs",
+              "DocumentMoniker": "C:\\Users\\STUDENT\\OneDrive\\Desktop\\NK project\\aw CodeyRaceWay\\Assets\\Scripts\\CheckpointCollision.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CheckpointCollision.cs",
+              "ToolTip": "C:\\Users\\STUDENT\\OneDrive\\Desktop\\NK project\\aw CodeyRaceWay\\Assets\\Scripts\\CheckpointCollision.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CheckpointCollision.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T22:21:39.805Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TriggerFinishLine.cs",
+              "DocumentMoniker": "C:\\Users\\STUDENT\\OneDrive\\Desktop\\NK project\\aw CodeyRaceWay\\Assets\\Scripts\\TriggerFinishLine.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\TriggerFinishLine.cs",
+              "ToolTip": "C:\\Users\\STUDENT\\OneDrive\\Desktop\\NK project\\aw CodeyRaceWay\\Assets\\Scripts\\TriggerFinishLine.cs",
+              "RelativeToolTip": "Assets\\Scripts\\TriggerFinishLine.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAQwBMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-01T21:13:39.202Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
